@@ -1,0 +1,32 @@
+.notes {
+  width: 400px;
+  margin: 20px auto;
+  border: 1px solid black;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+}
+.notes-adding {
+  padding: 20px;
+}
+.notes-adding__input {
+  border: 1px solid black;
+}
+.notes-adding__button {
+  padding: 10px;
+}
+
+.notes-list-note-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px;
+}
+
+.notes-list-note-block__delete-btn,
+.notes-list-note-block__rename-btn {
+  padding: 10px;
+}
